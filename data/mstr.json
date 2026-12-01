@@ -1,14 +1,19 @@
 {
-  "generatedAt": "2026-11-30T08:46:37Z",
+  "generatedAt": "2026-12-01T16:20:07Z",
   "source": "data.sec.gov",
   "company": "MicroStrategy / Strategy (CIK 1050446)",
   "note": "Liet ke 8-K gan nhat de nguoi dung tu xem mua/ban.",
   "latest8K": {
-    "date": "2026-11-23",
+    "date": "2026-11-30",
     "form": "8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/0001193125-26-470961-index.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/0001193125-26-480940-index.htm"
   },
   "recent8K": [
+    {
+      "date": "2026-11-30",
+      "form": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/0001193125-26-480940-index.htm"
+    },
     {
       "date": "2026-11-23",
       "form": "8-K",
@@ -28,11 +33,6 @@
       "date": "2026-11-02",
       "form": "8-K",
       "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526442707/0001193125-26-442707-index.htm"
-    },
-    {
-      "date": "2026-10-29",
-      "form": "8-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526437776/0001193125-26-437776-index.htm"
     }
   ]
 }
