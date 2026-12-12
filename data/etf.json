@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-11T15:28:41Z",
+  "generatedAt": "2026-12-12T14:56:55Z",
   "source": "farside.co.uk/btc (best-effort)",
   "unit": "trieu USD",
   "latestDate": "2026-12-11",
-  "latestNetFlow": 0.0,
-  "outflowStreak": 0,
+  "latestNetFlow": -197.2,
+  "outflowStreak": 2,
   "recent": [
     {
       "date": "2026-12-03",
@@ -32,7 +32,7 @@
     },
     {
       "date": "2026-12-11",
-      "total": 0.0
+      "total": -197.2
     }
   ]
 }
