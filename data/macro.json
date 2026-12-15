@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-14T14:37:14Z",
+  "generatedAt": "2026-12-15T19:42:00Z",
   "note": "Auto tu FRED (St. Louis Fed). DTWEXBGS=chi so Do broad, DGS10=10Y, DFII10=10Y real, WM2NS=M2.",
   "dxy": {
-    "value": 124.589,
-    "chg20": 3.191,
+    "value": 125.16,
+    "chg20": 2.617,
     "trend": "up",
-    "date": "2026-12-04"
+    "date": "2026-12-11"
   },
   "us10y": {
-    "value": 4.93,
-    "chg20": -0.05,
+    "value": 4.88,
+    "chg20": -0.22,
     "trend": "down",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   "realYield": {
-    "value": 2.8,
-    "chg20": 0.02,
-    "trend": "up",
-    "date": "2026-12-10"
+    "value": 2.79,
+    "chg20": -0.07,
+    "trend": "down",
+    "date": "2026-12-11"
   },
   "m2": {
     "value": 23489.1,
